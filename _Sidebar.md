@@ -1,4 +1,4 @@
-# Sections
+### Sections
 
 - [Home](https://github.com/benawad/destiny/wiki)
 - [The core concept](https://github.com/benawad/destiny/wiki#the-core-concept)
