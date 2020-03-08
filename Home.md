@@ -193,5 +193,3 @@ Cli flag(s) | Config file property | Descrition
 `<path>` | `include` (`string[]`) | Path(s) that Destiny have to prettify. You can give multiples paths in the cli by splitting them with spaces (`destiny first/path second/path`). Destiny also support Globs `destiny ./src/**/*.{js, ts}`.
 `--write` / `-w` | `write` (`boolean`) | Tell Destiny to write changes that he propose you by default in the file tree.
 `--avoid-single-file` / `-S` | `avoidSingleFile` (`boolean`) | Indicate to Destiny if single files in folders should be avoided.
-
-## License [MIT](https://github.com/benawad/destiny/blob/develop/LICENSE)
