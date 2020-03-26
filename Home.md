@@ -192,8 +192,8 @@ You can see available options in the [API section](#api) of the documentation.
 
 Path(s) that Destiny have to prettify. You can give multiples paths in the cli by splitting them with spaces (`destiny first/path second/path`). Destiny also support globbing patterns `destiny ./src/**/*.{js, ts}`.
 
-**CLI:** `<path>`
-**Config file property:** `include` (`string[]`) 
+- **CLI:** `<path>`
+- **Config file property:** `include` (`string[]`) 
 
 ### Write
 
