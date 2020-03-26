@@ -188,8 +188,27 @@ You can see available options in the [API section](#api) of the documentation.
 
 ## API
 
-Cli flag(s) | Config file property | Descrition
----|---|---
-`<path>` | `include` (`string[]`) | Path(s) that Destiny have to prettify. You can give multiples paths in the cli by splitting them with spaces (`destiny first/path second/path`). Destiny also support Globs `destiny ./src/**/*.{js, ts}`.
-`--write` / `-w` | `write` (`boolean`) | Tell Destiny to write changes that he propose you by default in the file tree.
-`--avoid-single-file` / `-S` | `avoidSingleFile` (`boolean`) | Indicate to Destiny if single files in folders should be avoided.
+### Paths
+
+Path(s) that Destiny have to prettify. You can give multiples paths in the cli by splitting them with spaces (`destiny first/path second/path`). Destiny also support globbing patterns `destiny ./src/**/*.{js, ts}`.
+
+**CLI:** `<path>`
+**Config file property:** `include` (`string[]`) 
+
+### Write
+
+Tell Destiny to write changes that he propose you by default in the file tree.
+**CLI:** `--write` / `-w`
+**Config file property:** `write` (`boolean`)
+
+### Write
+
+Indicate to Destiny if single files in folders should be avoided.
+**CLI:** `--avoid-single-file` / `-S`
+**Config file property:** `avoidSingleFile` (`boolean`)  
+
+### Debug
+
+Print debugging information.
+**CLI:** `--debug`
+**Config file property:** `debug` (`boolean`)  
