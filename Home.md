@@ -202,7 +202,7 @@ Tell Destiny to write changes that he propose you by default in the file tree.
 - **CLI:** `--write` / `-w`
 - **Config file property:** `write` (`boolean`)
 
-### Write
+### Avoid single files
 
 Indicate to Destiny if single files in folders should be avoided.
 
