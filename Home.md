@@ -198,17 +198,20 @@ Path(s) that Destiny have to prettify. You can give multiples paths in the cli b
 ### Write
 
 Tell Destiny to write changes that he propose you by default in the file tree.
-**CLI:** `--write` / `-w`
-**Config file property:** `write` (`boolean`)
+
+- **CLI:** `--write` / `-w`
+- **Config file property:** `write` (`boolean`)
 
 ### Write
 
 Indicate to Destiny if single files in folders should be avoided.
-**CLI:** `--avoid-single-file` / `-S`
-**Config file property:** `avoidSingleFile` (`boolean`)  
+
+- **CLI:** `--avoid-single-file` / `-S`
+- **Config file property:** `avoidSingleFile` (`boolean`)  
 
 ### Debug
 
 Print debugging information.
-**CLI:** `--debug`
-**Config file property:** `debug` (`boolean`)  
+
+- **CLI:** `--debug`
+- **Config file property:** `debug` (`boolean`)  
